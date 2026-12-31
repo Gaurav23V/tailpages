@@ -1,0 +1,11 @@
+[Unit]
+Description=tailpages — shared on your tailnet
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/tailpages
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target
